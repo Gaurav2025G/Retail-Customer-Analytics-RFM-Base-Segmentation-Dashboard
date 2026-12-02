@@ -39,7 +39,7 @@ This project analyzes historical e-commerce transactions to identify valuable cu
 | Unique Customers | 5,881 |
 | Distinct Invoices | 36,975 |
 | Countries | 41 |
-| Total Revenue | £17,374,804.25 |
+| Total Revenue | $17,374,804.25 |
 | At-Risk + Lost Customers | 39.9% |
 
 ## Dashboard Preview
