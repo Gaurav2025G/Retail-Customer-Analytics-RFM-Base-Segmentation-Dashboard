@@ -46,7 +46,7 @@ This project analyzes historical e-commerce transactions to identify valuable cu
 ## Dashboard Preview
 
 ### Business Overview – Revenue
-![Business Overview Revenue](screenshots/business-overview-revenue.png)
+![Revenue Dashboard](screenshots/business-overview-revenue.png)
 
 ### Business Overview – Customers
 ![Business Overview Customers](screenshots/business-overview-customers.png)
