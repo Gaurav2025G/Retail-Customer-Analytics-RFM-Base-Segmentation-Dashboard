@@ -1,4 +1,3 @@
-
 # Customer Analytics & RFM Segmentation
 
 A data analytics project focused on customer behavior, revenue performance, and RFM-based customer segmentation using Python, SQL, Excel, and Power BI.
@@ -46,16 +45,10 @@ This project analyzes historical e-commerce transactions to identify valuable cu
 ## Dashboard Preview
 
 ### Business Overview – Revenue
-![Revenue Dashboard](screenshots/business-overview-revenue.png)
-
-### Business Overview – Customers
-![Business Overview Customers](screenshots/business-overview-customers.png)
+<img width="1168" height="728" alt="business-overview-revenue png" src="https://github.com/user-attachments/assets/33ee3d0d-3815-4d38-bf16-b7d59d3abf6e" />
 
 ### RFM Segment Analysis
-![RFM Segment Analysis](screenshots/rfm-segment-analysis.png)
-
-### RFM Country Analysis
-![RFM Country Analysis](screenshots/rfm-country-analysis.png)
+<img width="1211" height="739" alt="rfm-segment-analysis png" src="https://github.com/user-attachments/assets/36738e21-096b-4803-b109-26f587fb5976" />
 
 ## Business Recommendations
 
